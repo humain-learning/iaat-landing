@@ -8,7 +8,7 @@ export const Overview = () => {
             </h1>
 
             <div className=" w-full px-5 py-5 md:max-w-[80%] lg:max-w-[70%] text-center">
-                <span>Gain a competitive advantage in the international education community. PGC-IB provides a pathway for you to gain a deep understanding of what it means to teach and lead in an IB context. Transform learning and be a catalyst for infusing higher-order thinking skills into a new generation of students. This 10-month, online, synchronous programme helps explore innovative approaches that transcend boundaries.</span>
+                <span>Gain a competitive advantage in the international education community. PGC-IB provides a pathway for you to gain a deep understanding of what it means to teach and lead in an IB context. Transform learning and be a catalyst for infusing higher-order thinking skills into a new generation of students. This 8-month, online, synchronous programme helps explore innovative approaches that transcend boundaries.</span>
             </div>
             <div className="w-full md:max-w-[80%] lg:max-w-[70%] px-5">
 

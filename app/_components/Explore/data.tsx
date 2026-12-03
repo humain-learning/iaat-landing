@@ -2,7 +2,7 @@ export const cards = [
     {
         id: 1,
         title: 'The Foundations of IB Philosophy',
-        description: 'The foundational philosophy, approach, structures and curriculum principles of the IB Primary Years Programme.'
+        description: 'The foundational philosophy, approach, structures and curriculum principles of the IB Programmes.'
     },
     {
         id: 2,
