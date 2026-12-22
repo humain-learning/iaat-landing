@@ -31,10 +31,10 @@ export const NavBar = () => {
       <div className="announcement-marquee bg-[#1d638f] p-2">
         <div className="announcement-marquee-track">
           <p className="announcement-marquee-item text-center md:w-full">
-            Attend the online information session for the Post Graduate Certificate in IB Education on 18<sup>th</sup> of December at 5PM IST by registering <a href="https://tinyurl.com/PGCIB-181226" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 font-bold">here</a>.
+            Attend the online information session for the Post Graduate Certificate in IB Education on 28<sup>th</sup> of December at 5PM IST by registering <a href="https://tinyurl.com/PGCIB-281226" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 font-bold">here</a>.
           </p>
           <p className="announcement-marquee-item text-center md:hidden" aria-hidden="true">
-            Attend the online information session for the Post Graduate Certificate in IB Education on 18<sup>th</sup> of December at 5PM IST by registering <a href="https://tinyurl.com/PGCIB-181226" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 font-bold">here</a>.
+            Attend the online information session for the Post Graduate Certificate in IB Education on 28<sup>th</sup> of December at 5PM IST by registering <a href="https://tinyurl.com/PGCIB-281226" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 font-bold">here</a>.
           </p>
         </div>
       </div>
